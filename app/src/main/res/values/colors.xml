@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="happy_yellow">#FFEB3B</color>
+    <color name="sad_blue">#2196F3</color>
+    <color name="angry_red">#F44336</color>
+    <color name="excited_orange">#FF9800</color>
+    <color name="tired_grey">#9E9E9E</color>
+    <color name="bored_brown">#795548</color>
+    <color name="stressed_purple">#9C27B0</color>
+    <color name="grateful_green">#4CAF50</color>
+    <color name="calm_teal">#00BCD4</color>
+
+    <color name="text_dark">#212121</color>
+    <color name="text_light">#FFFFFF</color>
+</resources>

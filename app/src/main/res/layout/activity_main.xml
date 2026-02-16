@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+    <!--    grid layout for de buttons-->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:layout_marginBottom="24dp"
+        android:text="@string/activity_main_header_text"
+        android:textSize="24sp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="3"
+        android:rowCount="3"
+        android:alignmentMode="alignMargins"
+        android:columnOrderPreserved="false">
+
+<!--        defining button layout-->
+        <Button
+            android:id="@+id/happy_button"
+            android:text="@string/happy_button_text"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            style="@style/EmotionButtonStyle"
+            android:backgroundTint="@color/happy_yellow"/>
+
+        <Button
+            android:id="@+id/sad_button"
+            android:text="@string/sad_button_text"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            style="@style/EmotionButtonStyle"
+            android:backgroundTint="@color/sad_blue"/>
+
+        <Button
+            android:id="@+id/angry_button"
+            android:text="@string/angry_button_text"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            style="@style/EmotionButtonStyle"
+            android:backgroundTint="@color/angry_red"/>
+
+        <Button
+            android:id="@+id/excited_button"
+            android:text="@string/excited_button_text"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            style="@style/EmotionButtonStyle"
+            android:backgroundTint="@color/excited_orange"/>
+
+        <Button
+            android:id="@+id/tired_button"
+            android:text="@string/tired_button_text"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            style="@style/EmotionButtonStyle"
+            android:backgroundTint="@color/tired_grey"/>
+
+        <Button
+            android:id="@+id/bored_button"
+            android:text="@string/bored_button_text"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            style="@style/EmotionButtonStyle"
+            android:backgroundTint="@color/bored_brown"/>
+
+        <Button
+            android:id="@+id/stressed_button"
+            android:text="@string/stressed_button_text"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            style="@style/EmotionButtonStyle"
+            android:backgroundTint="@color/stressed_purple"/>
+
+        <Button
+            android:id="@+id/grateful_button"
+            android:text="@string/grateful_button_text"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            style="@style/EmotionButtonStyle"
+            android:backgroundTint="@color/grateful_green"/>
+
+        <Button
+            android:id="@+id/calm_button"
+            android:text="@string/calm_button_text"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            style="@style/EmotionButtonStyle"
+            android:backgroundTint="@color/calm_teal"/>
+
+    </GridLayout>
+
+<!--    linear layout for the bottom buttons-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp">
+
+<!--        bottom buttons-->
+        <Button
+            android:id="@+id/history_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/history_button_text"
+            android:textSize="16sp"
+            android:layout_marginHorizontal="8dp"/>
+
+        <Button
+            android:id="@+id/summary_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/summary_button_text"
+            android:textSize="16sp"
+            android:layout_marginHorizontal="8dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">EmotiLog</string>
+    <string name="activity_main_header_text">How are you feeling today?</string>
+    <string name="happy_button_text">😊</string>
+    <string name="sad_button_text">😔</string>
+    <string name="angry_button_text">😡</string>
+    <string name="excited_button_text">🥳</string>
+    <string name="tired_button_text">🥱</string>
+    <string name="bored_button_text">🫩</string>
+    <string name="stressed_button_text">😰</string>
+    <string name="grateful_button_text">😇</string>
+    <string name="calm_button_text">😌</string>
+    <string name="history_button_text">History</string>
+    <string name="summary_button_text">Daily Summary</string>
+    <string name="summary_header_text">Today\'s Summary</string>
+    <string name="history_header_text">Emotion History</string>
+    <string name="history_fab_desc">Go Back</string>
+</resources>
